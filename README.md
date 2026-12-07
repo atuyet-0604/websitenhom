@@ -1,7 +1,7 @@
 # Dự án tạo Website WordPress
-##1. Giới thiệu
+## 1. Giới thiệu
 Website được xây dựng bằng WordPress
-##2. Thành viên
+## 2. Thành viên
 | STT |         Họ tên        |    Nhiệm vụ    |
 |  1  | Nguyễn Duy Tuấn Anh   |                |
 |  2  | Trần Tiến Đạt         |                |
